@@ -1,0 +1,25 @@
+[project]
+name = "img2fits"
+version = "0.1.0"
+description = "Convert a raw 16-bit image binary into a FITS file"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "astropy>=6.1",
+    "numpy>=2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
